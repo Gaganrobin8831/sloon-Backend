@@ -3,7 +3,7 @@ import mongoose from 'mongoose';
 
 export async function ConnectDB() {
     try{
-    const conintance = await mongoose.connect("mongodb://localhost:27017/saloon")
+    const conintance = await mongoose.connect(process.env.MONGODB_URI)
     console.log(`MONGODB RUN ON ${conintance.connection.host}`);
 
     }catch(error){

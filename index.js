@@ -1,3 +1,5 @@
+import dotnev from 'dotenv'
+dotnev.config()
 import express from 'express'
 import userRouter from './src/Routes/userRouter.js'
 import servicerouter from './src/Routes/servicerouter.js'
